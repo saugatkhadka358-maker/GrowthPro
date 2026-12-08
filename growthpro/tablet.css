@@ -1,0 +1,161 @@
+/* navbar  */
+.section {
+    display: none;
+}
+
+.navbtn {
+    display: none;
+}
+
+#navicon {
+    display: block;
+    font-size: 30px;
+}
+
+#navicon2 {
+    display: block;
+    font-size: 30px;
+    align-self: self-end;
+    padding: 25px;
+}
+
+/* herosection  */
+#homedesc {
+    width: 50%;
+}
+
+/* servicesection  */
+.servicemargin {
+    padding: 5px 20px;
+}
+
+#services {
+    flex-wrap: balance;
+}
+
+.service {
+    width: 32%;
+    margin: 8px 12px;
+}
+
+/* about section */
+#about {
+    height: 355px;
+    flex-wrap: wrap;
+}
+
+.about-img {
+    height: 270px;
+}
+
+.aboutcontent {
+    height: 270px;
+    width: 60%;
+    background: linear-gradient(180deg, #ffffff, #edc8a0);
+}
+
+.achivements {
+    height: 90px;
+    width: 100%;
+    display: flex;
+}
+
+.achivement {
+    align-self: center;
+    padding: 0 11px;
+}
+
+
+.achivement .icon {
+    margin: 0px 5px;
+}
+
+.achivenum {
+    margin: 0px 5px;
+}
+
+/* testimonials-section  */
+#testimonail {
+    height: 233px;
+}
+
+#testimonail h2 {
+    margin: 10px 0;
+}
+
+.reviews {
+    width: 97%;
+}
+
+.review {
+    height: 135px;
+    margin: 0px 6px;
+}
+
+.reviewprofile {
+    margin: 0px 10px;
+}
+
+.reviewcontent {
+    margin: 0px 0;
+}
+
+/* contactsection  */
+#contact {
+    height: 278px;
+}
+
+.contactbgimg {
+    height: 278px;
+}
+
+#contactinfo {
+    margin: 10px 45px;
+}
+
+.addressnextline {
+    flex-direction: column;
+    height: 50px;
+    justify-content: space-between;
+}
+
+.contactinfomargin {
+    margin: 3px 0;
+}
+
+.addresses {
+    margin: 6px 0;
+}
+
+.address {
+    width: 54%;
+}
+
+/* reuse  */
+.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 1;
+    height: 100vh;
+    width: 40%;
+    background-color: #512d15;
+    color: white;
+}
+
+.active a {
+    padding: 21px 0;
+    font-size: 22px;
+}
+
+.active2 {
+        display: block;
+        position: absolute;
+        z-index: 2;
+        right: 116px;
+        top: 496px;
+    }
