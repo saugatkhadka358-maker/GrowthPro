@@ -222,6 +222,7 @@ form {
 .active a {
     padding: 21px 0;
     font-size: 22px;
+    color: white;
 }
 
 .active2 {
