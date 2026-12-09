@@ -26,7 +26,7 @@
 
 /* herosection  */
 #homesection {
-    height: 308px;
+    height: 326px;
     margin-left: 20px;
 }
 
@@ -58,7 +58,7 @@ h1.homecontent {
 }
 
 .bg-img {
-    height: 410px;
+    height: 428px;
 }
 
 /* servicesection  */
@@ -80,7 +80,7 @@ h1.homecontent {
 
 .service {
     width: 90%;
-    margin: 5px 12px;
+    margin: 8px 12px;
 }
 
 /* about section */
@@ -251,6 +251,7 @@ form {
 .active a {
     padding: 21px 0;
     font-size: 22px;
+    color: white;
 }
 
 .active2 {
